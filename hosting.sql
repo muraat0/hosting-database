@@ -89,7 +89,7 @@ CREATE TABLE `servers` (
 --
 
 INSERT INTO `servers` (`user_name`, `IP`, `Sure`, `Ozellikler`, `İD`) VALUES
-('Murat', 540, '2025-03-31', '8GB RAM', 1);
+('Ornek', 540, '2025-03-31', '8GB RAM', 1);
 
 --
 -- Tetikleyiciler `servers`
@@ -128,7 +128,7 @@ CREATE TABLE `users` (
 --
 
 INSERT INTO `users` (`İD`, `Ad`, `Soyad`, `Yas`, `Telefon`, `Bakiye`, `Eposta`, `Adres`, `Domain`, `Vds`, `Gameserver`) VALUES
-(1, 'Murat', 'Cinar', 19, 2147, 10, 'krozfayerxx@gmail.com', 'Mus', 'yok', 'var', 'yok');
+(1, 'Ornek', 'Kullanici', 25, 0, 10, 'ornek@example.com', 'Istanbul', 'yok', 'var', 'yok');
 
 --
 -- Dökümü yapılmış tablolar için indeksler
